@@ -1,7 +1,10 @@
 {
   "name": "pixabay-clone",
+  "homepage": "https://rakshith-28-rak.github.io/PixaWay/",
   "private": true,
   "version": "0.0.0",
+  "predeploy" : "npm run build",
+  "deploy":"gh-pages -d dist"
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,6 +13,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
